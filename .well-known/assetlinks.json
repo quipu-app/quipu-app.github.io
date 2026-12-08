@@ -14,5 +14,13 @@
       "package_name": "io.github.quipu_app.office",
       "sha256_cert_fingerprints": ["32:BC:56:51:47:58:08:D0:D8:96:72:E2:AE:9A:A0:F0:42:70:CF:0C:D1:87:2D:80:7D:F3:79:CF:ED:1A:2A:2E"]
     }
+  },
+    {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.quipu_app.cuentas",
+      "sha256_cert_fingerprints": ["44:81:64:E6:BA:9C:E4:5A:7C:59:80:2B:CB:47:F7:79:8B:DE:B1:AC:C0:B8:78:A2:B9:6F:1C:F7:E0:98:A8:0C"]
+    }
   }
 ]
