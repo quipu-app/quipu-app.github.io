@@ -7,6 +7,15 @@
 <meta name="description" content="Quipu Asistente: un asistente de escritorio con personajes que te acompañan. Foco, Notas, Agenda, Tiempo y Sonidos en una consola.">
 <link rel="icon" href="img/favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=VT323&display=swap">
+
+  /* Quipu Cuentas */
+  #quipu-cuentas { display: flex; flex-wrap: wrap; gap: 56px; align-items: center; padding: 0 24px 100px; scroll-margin-top: 90px; }
+  #quipu-cuentas .foto { flex: 1 1 380px; max-width: 480px; min-width: 0; margin: 0 auto; border-radius: 24px; }
+  #quipu-cuentas .info { flex: 999 1 460px; display: flex; flex-direction: column; gap: 22px; }
+  #quipu-cuentas .destacada { border: 3px solid var(--oro); }
+  #quipu-cuentas .proximamente { opacity: .55; pointer-events: none; }
+  @media (max-width: 700px) { #quipu-cuentas { padding: 0 18px 56px; gap: 32px; } }
+  
 <style>
   :root { --fondo: #0d1730; --fondo2: #0a1226; --tarjeta: #16254a; --crema: #f5eedc; --texto: #c9d2e8;
           --apagado: #9fb0d6; --oro: #f4b83a; --oro-osc: #b9821a; --azul: #2f5fb3; }
@@ -187,6 +196,7 @@
     <div class="links">
       <a href="#asistente">El asistente</a>
       <a href="#lector-pdf">Lector de PDF</a>
+      <a href="#quipu-cuentas">Cuentas</a>
       <a href="#quipu-office">Office</a>
       <a href="#personajes">Personajes</a>
       <a href="#sobre-mi">Sobre mí</a>
@@ -319,6 +329,35 @@
     </div>
   </section>
 
+  <section id="quipu-cuentas" class="ancho">
+    <div class="info">
+      <span class="retro">QUIPU CUENTAS</span>
+      <h2>Tu plata, clara y siempre a mano.</h2>
+      <p>Anotá tus gastos e ingresos, mirá en qué se te va la plata y armá presupuestos y metas de ahorro. Todo en la consola de Quipu: las luces te avisan cuando te acercás al tope del mes y la lente se ilumina cada vez que guardás.</p>
+      <div class="funciones">
+        <div class="destacada"><b>Importá tu Excel</b><span>¿Llevabas tus gastos en una planilla? Quipu Cuentas lee todas las solapas, reconoce las columnas solo y trae años de movimientos en segundos.</span></div>
+        <div><b>Tableros</b><span>Gastos por categoría en una torta y barras mes a mes para ver cómo venís.</span></div>
+        <div><b>Presupuestos y metas</b><span>Topes por categoría con semáforo, metas de ahorro y cierre de mes guiado.</span></div>
+        <div><b>Se actualiza sola</b><span>Las mejoras llegan solas: no hace falta descargar ni reinstalar nada. Y funciona sin internet.</span></div>
+      </div>
+      <p><b>Próximamente, la versión para la compu:</b> vas a ver tus datos todavía mejor, en pantalla grande, y se van a sincronizar entre el celu y la compu.</p>
+      <div class="descarga">
+        <a class="boton" href="https://github.com/quipu-app/quipu-cuentas/releases/latest/download/Quipu-Cuentas.apk">Descargar para Android</a>
+        <a class="boton boton-claro proximamente" aria-disabled="true">Para la compu: muy pronto</a>
+        <small>Gratis · Celulares y tabletas Android</small>
+      </div>
+      <details class="instalar">
+        <summary>¿Cómo instalo Quipu Cuentas en Android?</summary>
+        <ol>
+          <li>Desde el celu o la tableta, tocá <b>Descargar para Android</b> y abrí el archivo cuando termine.</li>
+          <li>Si Android avisa que no puede instalar apps de esa fuente, tocá <b>Configuración</b>, activá <b>Permitir de esta fuente</b> y volvé atrás.</li>
+          <li>Tocá <b>Instalar</b>. Si aparece Play Protect con “App no reconocida”, tocá <b>Más detalles</b> y después <b>Instalar de todas formas</b>.</li>
+          <li>Listo: de ahora en más, Quipu Cuentas se actualiza sola.</li>
+        </ol>
+      </details>
+    </div>
+    <img class="foto" src="img/quipu-cuentas.jpg" alt="Quipu Cuentas en el celular: importar desde Excel y tablero del mes">
+  </section>
   <section id="personajes" class="ancho">
     <header>
       <span class="retro">LOS PERSONAJES</span>
@@ -347,6 +386,7 @@
       <div class="lista"><span class="retro">DISPONIBLE</span><b>Quipu Asistente para celular</b><span>Para Android, con tus mismos datos por Google Drive.</span></div>
       <div class="lista"><span class="retro">DISPONIBLE</span><b>Quipu Lector de PDF</b><span>Para Windows y Android: tus apuntes con anotaciones, carpetas y Google Drive.</span></div>
       <div class="lista"><span class="retro">DISPONIBLE</span><b>Quipu Office</b><span>Para Windows y Android: textos, planillas y presentaciones, con Google Drive.</span></div>
+      <div class="lista"><span class="retro">DISPONIBLE</span><b>Quipu Cuentas</b><span>Para Android: gastos, tableros, presupuestos y metas. Importa tus planillas de Excel. Pronto en la compu.</span></div>
       <div><span class="retro" style="color:var(--apagado)">EN EL TALLER</span><b>Nuevos desarrollos</b><span>Nuevas aplicaciones que reúnen, en un solo lugar, lo que usamos cada día.</span></div>
     </div>
   </section>
@@ -384,9 +424,9 @@
   <div class="ancho">
     <img src="img/placa.png" alt="Quipu">
     <!-- CAMBIÁ TU_USUARIO POR TU USUARIO DE INSTAGRAM (en el enlace y en el texto) -->
-    <a href="https://instagram.com/quipu_app">
+    <a href="https://instagram.com/quipu_estudio">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle></svg>
-      <span>@quipu_app</span>
+      <span>@quipu_estudio</span>
     </a>
     <div class="derecha">
       <a href="privacidad.html">Privacidad</a>
